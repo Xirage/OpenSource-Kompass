@@ -4,6 +4,7 @@ title = "Mediennutzung"
 
 ## Bilder und Musik
 - **Musicolet:** Die beste App zum Offline-Musikhören für die eigene MP3-Sammlung. Extrem viele nützliche Features, z. B. 20 parallele Warteschlangen. (Leider nicht Open Source und damit nicht in F-Droid verfügbar, aber hat keinen Internetzugriff –> keine Daten werden gesendet.)
+- **Elisa:** Übersichtlicher Musikplayer lokaler Dateien für den PC. Hat die wichtigsten Features, wie abspielen direkt aus einem Ordner, abspielen von Genres und besitzt eine Warteschlange.
 - **Aves:** Eine herausragende Galerie mit vielen Funktionen wie Tags, Orts- und Datumsbearbeitung usw..
 
 ## Social Media

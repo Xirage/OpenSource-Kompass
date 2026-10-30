@@ -9,6 +9,4 @@ rein privat ist. Statt deiner Privatadresse kannst du eine c/o-/Impressum-Adress
 zeigen willst. Ein Postfach allein reicht rechtlich NICHT aus.
 -->
 
-## Verantwortlicher
-Maximilian Geiger
-geiger-max@mailbox.org
+Mail: hhnr.mx@mailbox.org

@@ -8,6 +8,7 @@ title = "Produktivität"
 - **TimeR Machine:** App für personalisierte Wecker Sequenzen (z. B. fürs Training: Nach 3 Minuten Timer vibriert das Handy, 1 Minute Pause, wieder 4 Minuten Training usw.).
 - **Tasks.org:** Einfachere To-Do-Liste für alle, die eine schlankere Alternative zu SuperProductivity suchen.
 - **Bildschirmzeit:** Schlanker Tracker, der anzeigt, wie viel Zeit in welchen Apps verbracht wurde.
+- **Website-Limiter:** Chrome-Erweiterung, mit der sich Websites (z. B. YouTube) zu bestimmten Tageszeiten sperren und ein tägliches Nutzungslimit festlegen lassen. (Von mir selbst entwickelt, Link: https://chromewebstore.google.com/detail/website-limiter/iidliadbfnfcejkllldfefknbejjcjbk)
 
 ---
 
@@ -34,4 +35,3 @@ title = "Produktivität"
 - **Stepsy:** App zum Zählen von Schritten.
 - **Anki:** Eine der besten Flashcard-Apps und wissenschaftlich fundierte Methode, um Neues zu lernen.
 - **Open Reads:** Schöne Offline-App, um gelesene Bücher zu tracken.
-- **Website-Limiter:** Chrome-Erweiterung, mit der sich Websites (z. B. YouTube) zu bestimmten Tageszeiten sperren und ein tägliches Nutzungslimit festlegen lassen. (Von mir selbst entwickelt, Link: https://chromewebstore.google.com/detail/website-limiter/iidliadbfnfcejkllldfefknbejjcjbk)
