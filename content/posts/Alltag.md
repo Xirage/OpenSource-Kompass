@@ -1,11 +1,11 @@
 +++
 title = "Alltag"
 +++
-
+---
 ## Finanzen
 - **Oinkoin:** Gute Offline-App zum Tracken der Ausgaben
 - **Currencies:** Einfacher, nützlicher Währungsrechner
-
+---
 ## Weiteres
 - **Audile:** Shazam-Alternative zum Erkennen von Liedern
 - **Fairscan:** Einfacher, nützlicher Dokumentenscanner
