@@ -8,8 +8,8 @@ title = "Sicherheit"
 - **Bitwarden:** Guter Open-Source-Passwortmanager.
 ---
 ## 2FA-Apps
-- **Aegis:** Sehr gute 2FA-App. (Auch z. B. für Google, Microsoft Konten nutzbar)
+- **Aegis:** Sehr gute Multi-Faktor-Authentifizierungs App. (Auch für Google, Microsoft,... Konten nutzbar)
 ---
 ## VPN
-- **WireGuard:** App/Programm, um einfach einen VPN-Server auf dem heimischen Router (z. B. Fritzbox) einzurichten – ideal für sicheres Arbeiten in ungeschützten WLANs.
-- **Proton:** Open-Source-basiertes Unternehmen, das auch einen VPN-Dienst anbietet.
+- **WireGuard:** App/Programm, um einfach einen VPN-Server auf dem heimischen Router (z. B. Fritzbox) einzurichtens.
+- **Proton:** Open-Source-basiertes Unternehmen, das einen VPN-Dienst anbietet.

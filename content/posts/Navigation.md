@@ -4,7 +4,7 @@ title = "Navigation"
 ---
 ## Datenbereitstellung
 - **OpenStreetMap:** Ein sehr praktisches, dezentrales Open-Source-Projekt, das eine Karte der Erde bereitstellt und bei dem jeder mithelfen kann. Sehr viele Websiten und Programme verwenden OpenStreetMap für ihre Kartendaten.
-- **Overpass Turbo:** Unschlagbar, um spezifische Orte zu finden. Basiert auf OpenStreetMap. Beispiel: Für eine Kanu-Tour kann man mit einfachem Code (heute leicht per KI erzeugbar) einen Fluss hervorheben und alle Wehre, Dämme oder Wasserkraftwerk im Umkreis anzeigen lassen.
+- **Overpass Turbo:** Unschlagbar, um spezifische Orte zu finden. Basiert auf OpenStreetMap. Beispiel: Für eine Kanu-Tour kann man mit einfachem Code (heute leicht per KI erzeugbar) einen Fluss hervorheben und alle Wehre, Dämme oder Wasserkraftwerke im Umkreis anzeigen lassen.
 - **OpenRailwayMap:** Übersichtliche Darstellung der weltweiten Gleisverbindungen mit Details wie Höchstgeschwindigkeiten oder Elektrifizierung. Basiert auf OpenStreetMap. Ideal, um z. B. Zugreisen zu planen.
 ---
 ## Navigieren

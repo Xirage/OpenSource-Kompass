@@ -3,7 +3,7 @@ title = "Systemerweiterungen"
 +++
 ---
 - **microG:** Ermöglicht die Nutzung von Google-Apps auf entgoogelten Smartphones (fast unverzichtbar z. B. auf /e/OS/).
-- **Shelter:** App zum Klonen von Apps, um dieselbe App unabhängig zweimal auf einem Gerät zu nutzen. Super praktisch z. B. für Öffi, um zwei Reiseoptionen schnell zu vergleichen.
+- **Shelter:** Ermöglicht das Klonen von Apps, um sie zweimal auf einem Gerät nutzen zu können. Sehr praktisch z. B. für Öffi, um zwei Reiseoptionen schnell zu vergleichen.
 - **Neo Launcher:** Schöner und übersichtlicher Android Home-Launcher.
 - **Shizuku:** App, um Root-Zugriff auf Android zu erhalten, ohne das Gerät rooten zu müssen.
 - **Waydroid:** Programm, um Android-Apps auf dem PC auszuführen.
