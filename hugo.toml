@@ -5,6 +5,7 @@ theme = "PaperMod"
 enableRobotsTXT = true
 
 [params]
+mainSections = ["posts"]
 homeInfoParams.Content = """
 ## Einleitung
 
@@ -27,6 +28,7 @@ Meine Lieblingssoftware, die ich sehr gerne nutze, ist grün markiert.
 Die anderen Einträge sind natürlich auch sehr praktisch.
 Anhand der Rahmenfarbe ist zu sehen, wo man die Software nutzen kann (Handy, Computer, Browser). 
 Hat sie einen schwarzen oder weißen Rahmen, ist sie überall verfügbar.
+Ihr könnt den Kompass auch per RSS abonnieren. Fügt dazu einfach opensourcekompass.de in eurem RSS-Reader hinzu (z. B. bei Feeder). Bei Ergänzungen und Änderungen schreibe ich einen kurzen Eintrag unter Was ist neu, und ihr bekommt automatisch eine Nachricht.
 
 {{< svgmap src="images/os-kompass-map.svg" >}}
 

@@ -12,4 +12,4 @@ title = "Handy"
 - **NeoStore:** Eine Weiterentwicklung von F-Droid, die zusätzlich andere Pakete (z. B. Signal) anbietet und gleichzeitig alles von F-Droid enthält. Zudem werden regelmäßig neue Apps vorgeschlagen – so habe ich schon viele interessante Entdeckungen gemacht.
 - **Aurora Store:** Unoffizieller Open-Source-Client für Google Play. Mit ihm kann man die meisten Apps vom Google Play Store herunterladen.
 - **App Lounge:** Interner AppStore von /e/OS/, versucht den Appdownload aus dem Play Store und F-Droid in einem zu kombinieren. War in der Vergangenheit manchmal etwas instabil. 
-- **Obtanium:** Ermöglicht das Installieren und Aktualisieren von Apps direkt aus der Quelle (z. B. GitHub). Besonders praktisch für Apps wie Öffi NG, die nicht auf F-Droid veröffentlicht sind.
+- **Obtainium:** Ermöglicht das Installieren und Aktualisieren von Apps direkt aus der Quelle (z. B. GitHub). Besonders praktisch für Apps wie Öffi NG, die nicht auf F-Droid veröffentlicht sind.
